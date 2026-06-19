@@ -1,0 +1,47 @@
+[
+  {
+    "id": "case-1",
+    "stNumber": "ST/450/2024",
+    "cnrNumber": "MHCB010023452024",
+    "court": "Bombay High Court",
+    "policeStation": "Marine Drive PS",
+    "acts": ["BNS", "BNSS", "BSA"],
+    "plaintiff": "State of Maharashtra",
+    "defendants": ["Rohan Deshmukh", "Vipin Mehta"],
+    "hearingDate": "2026-06-15",
+    "smsNumber": "9876543210",
+    "clientId": "cli-1",
+    "advocateId": "adv-1",
+    "status": "Active"
+  },
+  {
+    "id": "case-2",
+    "stNumber": "ST/890/2023",
+    "cnrNumber": "DLHC020087652023",
+    "court": "Delhi High Court",
+    "policeStation": "Connaught Place PS",
+    "acts": ["CPC", "Contract Act"],
+    "plaintiff": "Meera Nair",
+    "defendants": ["Apex Corp India", "Logistics Ltd"],
+    "hearingDate": "2026-06-18",
+    "smsNumber": "8765432109",
+    "clientId": "cli-2",
+    "advocateId": "adv-2",
+    "status": "Active"
+  },
+  {
+    "id": "case-3",
+    "stNumber": "ST/120/2025",
+    "cnrNumber": "DLHC030012902025",
+    "court": "District Court, Dwarka",
+    "policeStation": "Dwarka Sec-23 PS",
+    "acts": ["BNS", "Specific Relief Act"],
+    "plaintiff": "Sunil Gupta",
+    "defendants": ["Rajiv Singhal"],
+    "hearingDate": "2026-06-22",
+    "smsNumber": "7654321098",
+    "clientId": "cli-3",
+    "advocateId": "adv-2",
+    "status": "Active"
+  }
+]

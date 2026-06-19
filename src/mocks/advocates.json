@@ -1,0 +1,58 @@
+[
+  {
+    "id": "adv-1",
+    "name": "Arjun Mehta",
+    "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=200",
+    "mobile": "1234599999",
+    "registrationNumber": "MAH/1234/2015",
+    "copNumber": "COP-98765",
+    "barAssociation": "Bombay Bar Association",
+    "court": "Bombay High Court",
+    "practiceAreas": ["Civil", "Corporate", "Arbitration"],
+    "location": "Mumbai",
+    "rating": 4.9,
+    "experience": 12
+  },
+  {
+    "id": "adv-2",
+    "name": "Priya Sharma",
+    "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200",
+    "mobile": "1234588888",
+    "registrationNumber": "D/5678/2018",
+    "copNumber": "COP-12345",
+    "barAssociation": "Delhi High Court Bar Association",
+    "court": "Delhi High Court",
+    "practiceAreas": ["Criminal", "Family", "Procedure"],
+    "location": "New Delhi",
+    "rating": 4.8,
+    "experience": 8
+  },
+  {
+    "id": "adv-3",
+    "name": "K. Srinivasan",
+    "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=200",
+    "mobile": "1234577777",
+    "registrationNumber": "TN/4321/2010",
+    "copNumber": "COP-67890",
+    "barAssociation": "Madras Bar Association",
+    "court": "Madras High Court",
+    "practiceAreas": ["Property", "Civil", "Contract Act"],
+    "location": "Chennai",
+    "rating": 4.7,
+    "experience": 16
+  },
+  {
+    "id": "adv-4",
+    "name": "Amit Banerjee",
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",
+    "mobile": "1234566666",
+    "registrationNumber": "WB/8765/2012",
+    "copNumber": "COP-54321",
+    "barAssociation": "Calcutta High Court Bar Association",
+    "court": "Calcutta High Court",
+    "practiceAreas": ["Environment", "Arbitration", "Specific Relief Act"],
+    "location": "Kolkata",
+    "rating": 4.6,
+    "experience": 14
+  }
+]

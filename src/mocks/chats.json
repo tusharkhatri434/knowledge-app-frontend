@@ -1,0 +1,122 @@
+[
+  {
+    "id": "chat-1",
+    "caseId": "case-1",
+    "advocateId": "adv-1",
+    "clientId": "cli-1",
+    "messages": [
+      {
+        "id": "msg-1-1",
+        "senderId": "adv-1",
+        "senderRole": "Advocate",
+        "text": "Namaste Rohan, I have reviewed the FIR copy you shared for ST/450/2024. We have a strong ground for anticipatory bail.",
+        "timestamp": "2026-06-14T09:30:00.000Z",
+        "status": "read"
+      },
+      {
+        "id": "msg-1-2",
+        "senderId": "cli-1",
+        "senderRole": "Client",
+        "text": "Thank you sir. I was very worried. What documents do you need from my side?",
+        "timestamp": "2026-06-14T09:34:00.000Z",
+        "status": "read"
+      },
+      {
+        "id": "msg-1-3",
+        "senderId": "adv-1",
+        "senderRole": "Advocate",
+        "text": "Please send your Aadhaar, the property sale deed, and the bank statements for the last 6 months.",
+        "timestamp": "2026-06-14T09:36:00.000Z",
+        "status": "read"
+      },
+      {
+        "id": "msg-1-4",
+        "senderId": "cli-1",
+        "senderRole": "Client",
+        "text": "I will upload them in the documents section by this evening.",
+        "timestamp": "2026-06-14T10:02:00.000Z",
+        "status": "read"
+      },
+      {
+        "id": "msg-1-5",
+        "senderId": "adv-1",
+        "senderRole": "Advocate",
+        "text": "Perfect. Our next hearing is on 15th June at the Bombay High Court. Please reach by 9:45 AM.",
+        "timestamp": "2026-06-15T18:15:00.000Z",
+        "status": "delivered"
+      }
+    ]
+  },
+  {
+    "id": "chat-2",
+    "caseId": "case-2",
+    "advocateId": "adv-2",
+    "clientId": "cli-2",
+    "messages": [
+      {
+        "id": "msg-2-1",
+        "senderId": "cli-2",
+        "senderRole": "Client",
+        "text": "Good morning ma'am. Any update on the arbitration filing against Apex Corp?",
+        "timestamp": "2026-06-16T04:20:00.000Z",
+        "status": "read"
+      },
+      {
+        "id": "msg-2-2",
+        "senderId": "adv-2",
+        "senderRole": "Advocate",
+        "text": "Good morning Meera. Yes, the statement of claim is drafted. I am attaching the contract clauses we will rely on.",
+        "timestamp": "2026-06-16T05:05:00.000Z",
+        "status": "read"
+      },
+      {
+        "id": "msg-2-3",
+        "senderId": "adv-2",
+        "senderRole": "Advocate",
+        "text": "The hearing is listed for 18th June at the Delhi High Court. We are well prepared.",
+        "timestamp": "2026-06-16T05:06:00.000Z",
+        "status": "read"
+      },
+      {
+        "id": "msg-2-4",
+        "senderId": "cli-2",
+        "senderRole": "Client",
+        "text": "That is reassuring. Should I be present in person?",
+        "timestamp": "2026-06-16T05:40:00.000Z",
+        "status": "delivered"
+      }
+    ]
+  },
+  {
+    "id": "chat-3",
+    "caseId": "case-3",
+    "advocateId": "adv-2",
+    "clientId": "cli-3",
+    "messages": [
+      {
+        "id": "msg-3-1",
+        "senderId": "adv-2",
+        "senderRole": "Advocate",
+        "text": "Hello Sunil, your bail application has been filed. The matter is at District Court, Dwarka.",
+        "timestamp": "2026-06-13T11:10:00.000Z",
+        "status": "read"
+      },
+      {
+        "id": "msg-3-2",
+        "senderId": "cli-3",
+        "senderRole": "Client",
+        "text": "Thank you so much ma'am. When is the next date?",
+        "timestamp": "2026-06-13T11:25:00.000Z",
+        "status": "read"
+      },
+      {
+        "id": "msg-3-3",
+        "senderId": "adv-2",
+        "senderRole": "Advocate",
+        "text": "22nd June. I will share the cause list once it is published. Stay available on phone that morning.",
+        "timestamp": "2026-06-13T11:28:00.000Z",
+        "status": "read"
+      }
+    ]
+  }
+]

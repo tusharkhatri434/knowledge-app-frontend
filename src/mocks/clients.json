@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cli-1",
+    "name": "Rohan Deshmukh",
+    "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200",
+    "email": "rohan.deshmukh@gmail.com",
+    "legalInterest": "Property Dispute",
+    "emergencyContact": "9876543210",
+    "mobile": "1234500001"
+  },
+  {
+    "id": "cli-2",
+    "name": "Meera Nair",
+    "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+    "email": "meera.nair@yahoo.com",
+    "legalInterest": "Contract Arbitration",
+    "emergencyContact": "8765432109",
+    "mobile": "1234500002"
+  },
+  {
+    "id": "cli-3",
+    "name": "Sunil Gupta",
+    "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+    "email": "sunil.gupta@outlook.com",
+    "legalInterest": "Bail Application",
+    "emergencyContact": "7654321098",
+    "mobile": "1234500003"
+  }
+]

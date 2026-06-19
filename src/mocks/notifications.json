@@ -1,0 +1,38 @@
+[
+  {
+    "id": "notif-1",
+    "title": "Hearing Scheduled",
+    "description": "Next hearing for State of Maharashtra vs Rohan Deshmukh is set for 2026-06-15 at 10:30 AM in Court Room 5.",
+    "timestamp": "2026-06-06T10:00:00Z",
+    "isRead": false,
+    "recipientId": "adv-1",
+    "recipientRole": "Advocate"
+  },
+  {
+    "id": "notif-2",
+    "title": "New Client Consultation",
+    "description": "A new client Rohan Deshmukh has linked their profile to your registered case ST/450/2024.",
+    "timestamp": "2026-06-05T15:30:00Z",
+    "isRead": true,
+    "recipientId": "adv-1",
+    "recipientRole": "Advocate"
+  },
+  {
+    "id": "notif-3",
+    "title": "Case Update",
+    "description": "Your advocate Arjun Mehta added a next hearing date: 2026-06-15.",
+    "timestamp": "2026-06-06T10:05:00Z",
+    "isRead": false,
+    "recipientId": "cli-1",
+    "recipientRole": "Client"
+  },
+  {
+    "id": "notif-4",
+    "title": "Counsel Assigned",
+    "description": "Advocate Priya Sharma has approved your matter linkage request for Case ST/890/2023.",
+    "timestamp": "2026-06-04T09:00:00Z",
+    "isRead": true,
+    "recipientId": "cli-2",
+    "recipientRole": "Client"
+  }
+]

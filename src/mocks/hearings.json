@@ -1,0 +1,35 @@
+[
+  {
+    "id": "hear-1",
+    "caseId": "case-1",
+    "caseName": "State of Maharashtra vs Rohan Deshmukh",
+    "stNumber": "ST/450/2024",
+    "court": "Bombay High Court - Court Room 5",
+    "hearingDate": "2026-06-15",
+    "hearingTime": "10:30 AM",
+    "purpose": "Admission & Interim Relief",
+    "advocateId": "adv-1"
+  },
+  {
+    "id": "hear-2",
+    "caseId": "case-2",
+    "caseName": "Meera Nair vs Apex Corp India",
+    "stNumber": "ST/890/2023",
+    "court": "Delhi High Court - Court Room 14",
+    "hearingDate": "2026-06-18",
+    "hearingTime": "11:45 AM",
+    "purpose": "Cross Examination",
+    "advocateId": "adv-2"
+  },
+  {
+    "id": "hear-3",
+    "caseId": "case-3",
+    "caseName": "Sunil Gupta vs Rajiv Singhal",
+    "stNumber": "ST/120/2025",
+    "court": "District Court, Dwarka - Court Room 202",
+    "hearingDate": "2026-06-22",
+    "hearingTime": "02:15 PM",
+    "purpose": "Final Arguments",
+    "advocateId": "adv-2"
+  }
+]

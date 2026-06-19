@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tpl-1",
+    "title": "Vakalatnama",
+    "category": "Procedure",
+    "description": "Standard document to authorize an advocate to represent a client in Indian courts.",
+    "fields": ["Court Name", "Case Number", "Plaintiff Name", "Defendant Name", "Advocate Name"],
+    "content": "IN THE COURT OF {courtName}\n\nIn the matter of:\n{plaintiff} ... Plaintiff\nVERSUS\n{defendant} ... Defendant\n\nKNOW ALL to whom these presents shall come that I/we, the Plaintiff/Defendant, do hereby appoint and retain {advocateName}, Advocate, to appear, plead, and act for me/us in the above-mentioned case and to conduct all proceedings therein..."
+  },
+  {
+    "id": "tpl-2",
+    "title": "Haziri Maafi (Exemption Application)",
+    "category": "Criminal",
+    "description": "Application under Section 317 of CrPC / 355 of BNSS for exemption from personal appearance.",
+    "fields": ["Court Name", "Case Number", "Accused Name", "Exemption Reason"],
+    "content": "IN THE COURT OF {courtName}\n\nIn the matter of:\nState vs {defendant}\nCNR: {cnrNumber}\n\nAPPLICATION UNDER SECTION 355 OF THE BHARATIYA NAGARIK SURAKSHA SANHITA (BNSS) FOR EXEMPTION FROM PERSONAL APPEARANCE OF THE ACCUSED APPLICANT\n\nMost Respectfully Showeth:\n1. That the above-titled case is pending before this Hon'ble Court and is fixed for hearing today.\n2. That the Accused is unable to appear personally before this court due to {exemptionReason}.\n3. That the absence of the accused is neither intentional nor deliberate but due to the bona fide reason stated above.\n\nWherefore it is prayed that this Hon'ble Court may kindly exempt the accused from personal appearance for today only in the interest of justice."
+  },
+  {
+    "id": "tpl-3",
+    "title": "Bail Application",
+    "category": "Criminal",
+    "description": "Standard petition for regular bail under Section 439 of CrPC / 483 of BNSS.",
+    "fields": ["Court Name", "Case Number", "Accused Name", "Police Station", "Offence Details"],
+    "content": "IN THE COURT OF {courtName}\n\nIn the matter of:\n{defendant} ... Accused/Applicant\nVERSUS\nState of Govt. of NCT ... Respondent\n\nAPPLICATION FOR REGULAR BAIL UNDER SECTION 483 OF BHARATIYA NAGARIK SURAKSHA SANHITA (BNSS) ON BEHALF OF THE ACCUSED\n\nMost Respectfully Showeth:\n1. That the applicant is currently in judicial custody in connection with FIR No. {stNumber} registered at PS {policeStation} under Sections 303, 318 of BNS.\n2. That the applicant is completely innocent and has been falsely implicated in this case due to political/personal animosity.\n3. That the applicant has deep roots in society and is not a flight risk.\n\nWherefore it is prayed that the applicant may kindly be released on bail on such terms and conditions as this Hon'ble Court deems fit."
+  },
+  {
+    "id": "tpl-4",
+    "title": "Affidavit",
+    "category": "Civil",
+    "description": "General purpose affidavit declaring facts under oath.",
+    "fields": ["Court Name", "Declarant Name", "Facts List"],
+    "content": "BEFORE THE OATH COMMISSIONER AT {courtName}\n\nIn the matter of:\n{plaintiff} vs {defendant}\n\nAFFIDAVIT\n\nI, {plaintiff}, aged about {age} years, resident of {address}, do hereby solemnly affirm and declare on oath as under:\n1. That I am the plaintiff in the above-titled suit and am fully conversant with the facts of the case.\n2. That the statements made in the accompanying plaint are true and correct to the best of my personal knowledge.\n3. That no part of it is false and nothing material has been concealed therefrom.\n\nDEPONENT\n\nVERIFICATION:\nVerified at {location} on this day that the contents of this affidavit are true and correct."
+  },
+  {
+    "id": "tpl-5",
+    "title": "Summoning Process Fee",
+    "category": "Procedure",
+    "description": "Form for depositing process fee for issuing summons to defendants.",
+    "fields": ["Court Name", "Case Number", "Party Name", "Amount"],
+    "content": "IN THE COURT OF {courtName}\n\nCase No: {stNumber}\n{plaintiff} vs {defendant}\n\nMEMORANDUM OF PROCESS FEE (PF)\n\nMost Respectfully Showeth:\n1. The plaintiff herewith deposits the prescribed Process Fee of Rs. {amount} for issuing summons/notices to the Defendants through Speed Post/Registered AD/Civil Courier.\n2. The correct address of the Defendant is attached herewith.\n\nFILED BY ADVOCATE FOR PLAINTIFF"
+  },
+  {
+    "id": "tpl-6",
+    "title": "Gate Pass Application",
+    "category": "Procedure",
+    "description": "Application to request visitor entry pass for court premises.",
+    "fields": ["Court Name", "Visitor Name", "Purpose", "Date"],
+    "content": "APPLICATION FOR COURT GATE PASS\n\nTo,\nThe Security In-Charge,\n{courtName}\n\nRespected Sir,\nKindly issue a visitor entry gate pass for today, {hearingDate}, to:\nName of Visitor: {visitorName}\nPurpose of Visit: To attend hearing in Case No: {stNumber} ({plaintiff} vs {defendant}).\n\nRecommended by: {advocateName}, Advocate (Registration No: {copNumber})"
+  }
+]
